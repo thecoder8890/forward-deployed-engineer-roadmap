@@ -453,7 +453,7 @@ Compensation varies by company, geography, and whether the role is closer to pro
 
 Table: recent compensation signals
 
-| Role and source | Geography signal | Compensation signal |
+| Role | Geography signal | Compensation signal |
 |---|---|---|
 | OpenAI Forward Deployed Engineer posting | US | $162K to $280K plus equity |
 | OpenAI Forward Deployed Software Engineer posting | US | $185K to $325K plus equity |
