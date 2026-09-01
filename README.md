@@ -347,6 +347,7 @@ A strong FDE portfolio is not a list of toy apps. It is a small number of delive
 - Working code with tests.
 - Deployment artefacts and runbooks.
 - A short demo video and a written case study focused on outcomes.
+- A reusable template pack for delivery drills, scope control, production readiness, and incident learning: [`capstone-project-templates/`](./capstone-project-templates/README.md).
 
 Skills to projects mapping chart
 
